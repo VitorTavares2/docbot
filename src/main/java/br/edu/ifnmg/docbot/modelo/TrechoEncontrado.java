@@ -44,6 +44,6 @@ public class TrechoEncontrado {
 
     @Override
     public String toString() {
-        return "TrechoEncontrado{" + descreverFonte() + "}";
+        return descreverFonte();
     }
 }

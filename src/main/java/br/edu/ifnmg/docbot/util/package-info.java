@@ -1,2 +1,2 @@
-/** Ferramentas pequenas: hash de senha, conversão de vetor e exportação de conversa. */
+/** Ferramentas pequenas: conversão do embedding entre double[] e bytes. */
 package br.edu.ifnmg.docbot.util;

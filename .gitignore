@@ -19,3 +19,7 @@ nbproject/
 # Sistema
 .DS_Store
 Thumbs.db
+
+# Cada um coloca os seus documentos; só a apostila de exemplo vai para o Git.
+documentos/*
+!documentos/apostila_poo_exemplo.pdf
