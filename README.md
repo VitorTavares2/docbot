@@ -43,7 +43,9 @@ O instalador pode rodar de novo sem problema. Ele pula o que já está instalado
 Os trechos ficam guardados no arquivo `docbot.db` (SQLite). Ao abrir o programa de novo, só os arquivos novos ou alterados são lidos.
 Um arquivo apagado da pasta sai da lista na próxima atualização.
 
-A pasta já vem com `apostila_poo_exemplo.pdf`. Pergunte `o que é polimorfismo?`: a resposta deve citar a página 4.
+A pasta já vem com 5 documentos de exemplo: 3 PDFs (POO, estruturas de dados e sistema solar) e 2 TXTs fictícios (manual de cafeteira e regulamento de biblioteca).
+Pergunte `o que é polimorfismo?`: a resposta deve citar a página 4 da apostila de POO.
+O roteiro completo de testes está em [ROTEIRO_DE_TESTES.md](ROTEIRO_DE_TESTES.md).
 
 ## Comandos do dia a dia
 

@@ -1,0 +1,23 @@
+MANUAL DE USO - CAFETEIRA AURORA CX-200 (produto fictício, criado para testes do DocBot)
+
+1. PRIMEIRO USO
+Antes do primeiro café, lave o reservatório e a jarra com água morna e detergente neutro. Depois, encha o reservatório com água limpa até a marca MAX e faça um ciclo completo sem pó de café. Descarte essa água.
+
+2. MEDIDAS RECOMENDADAS
+Use uma colher de sopa rasa de pó de café, cerca de 7 gramas, para cada 100 ml de água. Para a jarra cheia, de 1,2 litro, use 12 colheres. O filtro recomendado é o de papel número 103.
+
+3. PAINEL E BOTÕES
+O botão LIGA acende a luz verde. O botão FORTE aumenta o tempo de passagem da água e deixa o café mais encorpado. O botão TIMER programa o início do preparo em até 24 horas.
+A chapa mantém o café quente por 40 minutos. Depois disso, a cafeteira desliga sozinha para economizar energia.
+
+4. CÓDIGOS DE ERRO
+E1 - Reservatório vazio. Encha o reservatório e aperte LIGA de novo.
+E2 - Superaquecimento. Desligue da tomada e espere 15 minutos antes de usar de novo.
+E3 - Calcário acumulado. Faça a descalcificação descrita no item 5.
+E4 - Jarra fora do lugar. Encaixe a jarra até ouvir um clique.
+
+5. DESCALCIFICAÇÃO
+Faça a descalcificação a cada 3 meses, ou quando aparecer o erro E3. Misture 500 ml de vinagre branco com 500 ml de água e coloque no reservatório. Ligue a cafeteira sem pó de café e deixe passar metade da mistura. Desligue, espere 30 minutos e ligue de novo para passar o resto. Depois, faça dois ciclos só com água limpa para tirar o cheiro de vinagre.
+
+6. GARANTIA
+A garantia da Aurora CX-200 é de 12 meses a partir da data da nota fiscal. A garantia não cobre defeitos causados por falta de descalcificação nem por uso em tensão errada. A cafeteira funciona somente em 127 V.

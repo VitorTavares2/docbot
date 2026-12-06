@@ -20,6 +20,10 @@ nbproject/
 .DS_Store
 Thumbs.db
 
-# Cada um coloca os seus documentos; só a apostila de exemplo vai para o Git.
+# Cada um coloca os seus documentos; só os exemplos vão para o Git.
 documentos/*
 !documentos/apostila_poo_exemplo.pdf
+!documentos/estruturas_de_dados_java.pdf
+!documentos/sistema_solar.pdf
+!documentos/manual_cafeteira_aurora.txt
+!documentos/regulamento_biblioteca.txt

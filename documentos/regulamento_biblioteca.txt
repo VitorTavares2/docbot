@@ -1,0 +1,15 @@
+REGULAMENTO DA BIBLIOTECA DO CAMPUS (documento fictício, criado para testes do DocBot)
+
+Art. 1 - Podem fazer empréstimo os alunos com matrícula ativa, os professores e os técnicos administrativos. O usuário precisa apresentar a carteirinha ou um documento com foto.
+
+Art. 2 - Os alunos podem pegar até 3 livros ao mesmo tempo, por 14 dias. Os professores podem pegar até 5 livros, por 30 dias.
+
+Art. 3 - O usuário pode renovar o empréstimo até 2 vezes, pelo sistema ou no balcão, desde que o livro não tenha reserva de outra pessoa.
+
+Art. 4 - O atraso na devolução gera multa de R$ 1,00 por dia e por livro. Enquanto houver multa em aberto, o usuário não pode fazer novos empréstimos.
+
+Art. 5 - Livros da coleção de referência, como dicionários e enciclopédias, e os exemplares marcados com tarja vermelha só podem ser consultados dentro da biblioteca.
+
+Art. 6 - Em caso de perda ou dano, o usuário deve repor um exemplar igual ou, se o título estiver esgotado, um título indicado pela biblioteca.
+
+Art. 7 - A biblioteca funciona de segunda a sexta, das 7h30 às 22h, e aos sábados, das 8h às 12h. É proibido comer na área do acervo. As salas de estudo em grupo devem ser reservadas com 24 horas de antecedência, por no máximo 2 horas.

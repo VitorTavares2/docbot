@@ -38,10 +38,15 @@ public class ServicoRAG {
     private final Buscador buscador = new Buscador();
     private final MontadorDePrompt montadorDePrompt = new MontadorDePrompt();
 
-    /** Cria as tabelas do banco, se ainda não existirem. */
+    /** Usa o Ollama como IA e cria as tabelas do banco, se ainda não existirem. */
     public ServicoRAG(Configuracao configuracao, ConexaoSQLite conexao, File pastaDosDocumentos) {
+        this(configuracao, conexao, pastaDosDocumentos, new ProvedorOllama(configuracao));
+    }
+
+    /** Recebe a IA pronta: qualquer classe que implemente ProvedorLLM serve (os testes usam uma IA falsa). */
+    public ServicoRAG(Configuracao configuracao, ConexaoSQLite conexao, File pastaDosDocumentos, ProvedorLLM provedor) {
         this.configuracao = configuracao;
-        this.provedor = new ProvedorOllama(configuracao);
+        this.provedor = provedor;
         this.documentoDAO = new DocumentoDAO(conexao);
         this.trechoDAO = new TrechoDAO(conexao);
         this.pastaDosDocumentos = pastaDosDocumentos;
