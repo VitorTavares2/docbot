@@ -1,0 +1,10 @@
+# Scripts de Linux/macOS precisam de LF, senão o bash falha com "\r: command not found".
+*.sh   text eol=lf
+mvnw   text eol=lf
+
+# Scripts de Windows precisam de CRLF.
+*.bat  text eol=crlf
+*.cmd  text eol=crlf
+
+*.java text eol=lf
+*.pdf  binary

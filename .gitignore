@@ -1,0 +1,21 @@
+# Saída do Maven
+target/
+
+# Dados locais de cada PC
+docbot.db
+docbot.properties
+*.docbot
+ollama.log
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+nbproject/
+
+# Sistema
+.DS_Store
+Thumbs.db
